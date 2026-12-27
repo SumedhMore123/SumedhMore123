@@ -1,6 +1,6 @@
 # Sumedh More
 
-**B.Tech IT (AI/ML Minor) | CompTIA Security+ • ISC2 CC • C3SA | Focused on SOC Operations, SIEM & Cloud Security**
+**B.Tech in Information Technology | CompTIA Security+ • ISC2 CC • C3SA | Focused on SOC Operations, SIEM & Cloud Security**
 
 [Portfolio](https://sumedhmore.tech) • [LinkedIn](https://www.linkedin.com/in/sumedhmore-in/) • [Email](mailto:sumedh.infosec@gmail.com)
 
