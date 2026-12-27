@@ -1,18 +1,34 @@
-# 💫 About Me:
-i am a cybersecurity and cloud-security–focused IT engineering student specializing in blue-team operations, with practical experience in SOC workflows such as alert triage, SIEM log analysis, and incident investigation using Splunk and the ELK stack. Through academic projects and an internship, you have built detection rules, dashboards, and automated alerts for brute-force attacks, unauthorized access, and network anomalies, while also performing vulnerability assessments and network forensics using tools like Wireshark and Zeek. Your profile reflects a hands-on defender who combines detection engineering, threat analysis, and log-driven investigation skills, supported by certifications including ISC2 CC, CompTIA Security+, and the Google Cybersecurity Certificate, positioning you for entry-level SOC and cloud-security roles.
+# Sumedh More
 
+**B.Tech IT (AI/ML Minor) | CompTIA Security+ • ISC2 CC • C3SA | Focused on SOC Operations, SIEM & Cloud Security**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/sumedh_more01/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sumedh-more-cybersecurityengineer/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sumedhmorevlogs@gmail.com) 
+[Portfolio](https://sumedhmore.tech) • [LinkedIn](https://www.linkedin.com/in/sumedhmore-in/) • [Email](mailto:sumedh.infosec@gmail.com)
 
-# 💻 Tech Stack:
- ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SumedhMore123&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SumedhMore123&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SumedhMore123&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About Me
 
----
-[![](https://visitcount.itsvg.in/api?id=SumedhMore123&icon=0&color=0)](https://visitcount.itsvg.in)
+I am a B.Tech IT student (AI/ML Minor) at Dr. Babasaheb Ambedkar Technological University (DBATU), graduating in 2027, based in Pune, India. My hands-on focus is on Tier 1 SOC operations, SIEM alert triage and detection engineering (Splunk, ELK Stack), endpoint and network forensics (Sysmon, Wireshark, Zeek), vulnerability assessment, and multi-cloud security posture management (AWS, Azure, GCP). I completed a remote web application vulnerability assessment internship with DROP Organization (TDO) in May–June 2025, and I am actively seeking entry-level SOC Analyst, Security Analyst, or VAPT internships and roles.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured Projects
+
+| Project | Focus & Key Tools |
+| :--- | :--- |
+| [intelligent-multicloud-cspm](https://github.com/SumedhMore123/intelligent-multicloud-cspm) | Multi-cloud CSPM platform (AWS, Azure, GCP) with IAM, network & compliance scanners, FastAPI/React dashboard, and AI/ML incident categorization |
+| [soc-investigation-lab](https://github.com/SumedhMore123/soc-investigation-lab) | SOC Investigation & Incident Triage Lab featuring structured alert triage, evidence discipline, and Atomic Red Team simulation workflows |
+| [SIEM-Log-Analysis-ELK](https://github.com/SumedhMore123/SIEM-Log-Analysis-ELK) | SOC analyst case study on Elastic Stack (ELK) SIEM log triage, KQL threat hunting, anomaly visualization, and Kibana dashboards |
+| [EDR-Investigation](https://github.com/SumedhMore123/EDR-Investigation) | Endpoint detection, Advanced Hunting, and Live Response investigation lab built on Microsoft Defender for Endpoint (PowerShell, Python) |
+| [Network-Forensics-with-Wireshark-and-Zeek](https://github.com/SumedhMore123/Network-Forensics-with-Wireshark-and-Zeek) | Network forensics home lab on Linux using Wireshark and Zeek covering traffic capture, intrusion detection, and forensic findings |
+| [phishing-email-analysis](https://github.com/SumedhMore123/phishing-email-analysis) | Phishing email triage lab with 3 case investigations, IOC inventory, Splunk SPL detection queries, and an incident response playbook |
+
+## Certifications
+
+- **CompTIA Security+** (SY0-701)
+- **ISC2 Certified in Cybersecurity** (CC)
+- **Certified Cyber Security Analyst (C3SA)** – CyberWarFare Labs
+- **Google Cybersecurity Professional Certificate**
+
+## Core Technical Stack
+
+- **SIEM & EDR:** Splunk (SPL), Elastic Stack (ELK), Sysmon, LimaCharlie
+- **Network & Forensics:** Wireshark, Zeek, Packet Analysis, Endpoint Telemetry
+- **Vulnerability Assessment:** Nmap, Burp Suite, SQLMap, Nikto, Nessus Essentials, Metasploit, CyberChef, OWASP Top 10
+- **Cloud & Automation:** Python (Boto3, Azure SDK, GCP SDK), Linux (Kali, Parrot OS), PowerShell, Git & GitHub Actions
